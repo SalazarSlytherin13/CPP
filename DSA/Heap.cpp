@@ -4,22 +4,22 @@
 using namespace std;
 
 int main(){
+
+    priority_queue<int, vector<int>,greater<int>>pq;
    
-    priority_queue<pair<string,int>, vector<pair<string,int>>, greater<int>>pq;
-
-    pq.push({"Amit",11});
-    pq.push({"Anil",34});
-    pq.push({"Bhim",70});
-    pq.push({"Chaitanya",27});
-    pq.push({"Deepak",54});
-    pq.push({"Esha",87});
-
-    while(!pq.empty()){
-        cout<<
-        pq.pop();
-    }
-    
-
+                  
+    pq.push(10);
+    pq.push(70);
+    pq.push(90);
+    pq.push(80);
+    pq.push(188);
+    pq.push(23);
+    cout<<pq.top()<<" ";
+    pq.pop();
+    cout<<pq.top()<<" ";
+    pq.pop();
+    cout<<pq.top()<<" ";
+    pq.pop();
 
 
 }
