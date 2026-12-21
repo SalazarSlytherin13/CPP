@@ -19,7 +19,7 @@ class B: public A{
       }
 
       void f2(int x){                         //method hiding
-        cout<<"Function 2 from class b"<<endl;
+        cout<<"Function 2 from class B"<<endl;
         cout<<"The value of x is "<<x<<endl;
       }
 };
@@ -32,6 +32,7 @@ int main(){
     B B1;
     B1.f1();
     B1.f2(4);
+    B1.A::f2();
 
     B1.A::f1();
 
