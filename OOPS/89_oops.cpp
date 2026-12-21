@@ -2,12 +2,12 @@
 using namespace std;
 
 class Test{
-    public:
-      static int x, y;
+    // public:
+    //   static int x;
       
 };
 
-int Test::x=10;
+// int Test::x=10;
 
 int main(){
     Test T;
