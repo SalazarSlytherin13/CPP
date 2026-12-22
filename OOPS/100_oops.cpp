@@ -41,5 +41,8 @@ class Sample:public Example{
 int main(){
    Sample S2(300,400);
    S2.show();
+   S2:Example E1(100,200);
+   E1.display();
+
 
 }
